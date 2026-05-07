@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/windowBackground">
+
+    <LinearLayout
+        android:id="@+id/splashContent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <ImageView
+            android:id="@+id/logoImage"
+            android:layout_width="210dp"
+            android:layout_height="210dp"
+            android:src="@drawable/eclear_logo1"
+            android:scaleType="fitCenter"
+            android:contentDescription="eClearDIT Logo"
+            android:translationX="-500dp"
+            android:alpha="0" />
+
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="eClearDIT"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_blue"
+            android:layout_marginTop="18dp"
+            android:translationX="500dp"
+            android:alpha="0" />
+
+        <TextView
+            android:id="@+id/appSlogan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Smart Clearance, Simplified."
+            android:textSize="15sp"
+            android:textColor="@color/light_sub_text"
+            android:layout_marginTop="6dp"
+            android:alpha="0" />
+
+    </LinearLayout>
+
+</FrameLayout>

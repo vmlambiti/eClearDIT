@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main Brand Colors -->
+    <color name="primary_blue">#003366</color>
+    <color name="secondary_blue">#007BFF</color>
+    <color name="accent_yellow">#FFD700</color>
+
+    <!-- Light Theme Colors -->
+    <color name="light_background">#F5F7FA</color>
+    <color name="light_card">#FFFFFF</color>
+    <color name="light_text">#1A1A1A</color>
+    <color name="light_sub_text">#555555</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="dark_background">#0B1220</color>
+    <color name="dark_card">#121A2B</color>
+    <color name="dark_text">#FFFFFF</color>
+    <color name="dark_sub_text">#B0B8C4</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>
